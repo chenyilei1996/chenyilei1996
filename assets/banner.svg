@@ -57,7 +57,7 @@
 
   <!-- 左侧：身份 -->
   <rect x="72" y="104" width="3" height="112" rx="1.5" fill="url(#bar)"/>
-  <text x="96" y="112" font-family="'SF Pro Text','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12.5" letter-spacing="3.4" fill="#7C8AA5">YUELI GROUP · DIGITAL R&amp;D</text>
+  <text x="96" y="112" font-family="'SF Pro Text','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12.5" letter-spacing="3.4" fill="#7C8AA5">DIGITAL MANUFACTURING · AI AGENT</text>
   <text x="94" y="186" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="56" font-weight="600" fill="#F5F7FA">陈益磊</text>
   <text x="96" y="220" font-family="'SF Mono','JetBrains Mono',Menlo,monospace" font-size="17" fill="#7C8AA5">@chenyilei1996</text>
   <text x="96" y="266" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="18.5" fill="#C7D2E0">制造业数字化 · AI Agent · 自研系统</text>
